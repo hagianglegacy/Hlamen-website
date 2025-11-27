@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <title>Công ty TNHH TM SX Rượu Hà Giang - H'Lamen</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Công ty TNHH Thương Mại Sản Xuất Rượu Hà Giang - Thương hiệu H'Lamen - Di sản vùng cao nguyên đá" />
+
+    <style>
+        :root {
+            --primary: #8b4513;
+            --primary-dark: #5b2e0e;
+            --accent: #c8a15a;
+            --bg: #f6f2eb;
+            --text: #222;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* HEADER */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(6px);
+            border-bottom: 1px solid #e2d9c7;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 10px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo-box {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-circle {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 2px solid var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 18px;
+            color: var(--primary-dark);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-text span:first-child {
+            font-weight: 700;
+            font-size: 16px;
+        }
+
+        .logo-text span:last-child {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #666;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 18px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        nav li a {
+            padding: 6px 8px;
+            border-radius: 999px;
+            transition: 0.2s;
+        }
+
+        nav li a:hover {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        .nav-toggle {
+            display: none;
+            cursor: pointer;
+            font-size: 24px;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, #f4e5d2, #fdfaf5);
+            border-bottom: 1px solid #e2d9c7;
+        }
+
+        .hero-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 16px 50px;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #fff;
+            border-radius: 999px;
+            border: 1px solid #ead9c0;
+            padding: 4px 10px;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 14px;
+        }
+
+        .hero-badge span {
+            width: 6px;
+            height: 6px;
+            border-radius: 999px;
+            background: var(--accent);
+        }
+
+        .hero h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+            color: var(--primary-dark);
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero-sub {
+            font-size: 15px;
+            margin-bottom: 22px;
+            color: #444;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+            padding: 10px 18px;
+            border-radius: 999px;
+            font-size: 14px;
+            border: none;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 1px solid var(--primary);
+            color: var(--primary-dark);
+            padding: 10px 18px;
+            border-radius: 999px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .btn-outline:hover {
+            background: #fff;
+        }
+
+        .hero-note {
+            font-size: 12px;
+            color: #666;
+        }
+
+        .hero-image {
+            background: #fff;
+            border-radius: 18px;
+            border: 1px solid #e2d9c7;
+            padding: 18px;
+            box-shadow: 0 14px 30px rgba(0,0,0,0.06);
+        }
+
+        .hero-bottle {
+            height: 200px;
+            border-radius: 16px;
+            border: 1px solid #e2d9c7;
+            background: linear-gradient(180deg, #fdf6ed, #e2c39e);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 16px;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+        }
+
+        .hero-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            font-size: 11px;
+        }
+
+        .hero-tag {
+            padding: 5px 10px;
+            border-radius: 999px;
+            background: #f4e5d2;
+            border: 1px solid #ead9c0;
+        }
+
+        /* SECTION BASE */
+        section {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 16px;
+        }
+
+        section h2 {
+            font-size: 22px;
+            margin-bottom: 8px;
+            color: var(--primary-dark);
+        }
+
+        section .section-sub {
+            font-size: 13px;
+            margin-bottom: 22px;
+            color: #666;
+        }
+
+        /* ABOUT */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 25px;
+        }
+
+        .about-box {
+            background: #fff;
+            border-radius: 14px;
+            padding: 18px;
+            border: 1px solid #ead9c0;
+        }
+
+        .about-box h3 {
+            font-size: 15px;
+            margin-bottom: 8px;
+            color: var(--primary);
+        }
+
+        .about-list {
+            font-size: 14px;
+            padding-left: 16px;
+        }
+
+        .about-list li {
+            margin-bottom: 6px;
+        }
+
+        /* SERVICES */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 16px;
+            border: 1px solid #ead9c0;
+            font-size: 14px;
+        }
+
+        .card h3 {
+            font-size: 15px;
+            margin-bottom: 6px;
+            color: var(--primary);
+        }
+
+        .tagline {
+            font-size: 12px;
+            color: #777;
+            margin-bottom: 8px;
+        }
+
+        /* PRODUCTS */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .product {
+            background: #fff;
+            border-radius: 14px;
+            padding: 16px;
+            border: 1px solid #ead9c0;
+            font-size: 14px;
+        }
+
+        .product h3 {
+            font-size: 15px;
+            margin-bottom: 4px;
+            color: var(--primary);
+        }
+
+        .product span {
+            font-size: 12px;
+            color: #777;
+        }
+
+        /* CONTACT */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 20px;
+        }
+
+        form {
+            background: #fff;
+            border-radius: 14px;
+            padding: 16px;
+            border: 1px solid #ead9c0;
+        }
+
+        label {
+            font-size: 13px;
+            display: block;
+            margin-bottom: 4px;
+            font-weight: 500;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px 10px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            border: 1px solid #d5c7b0;
+            font-family: inherit;
+            font-size: 13px;
+        }
+
+        textarea {
+            min-height: 80px;
+            resize: vertical;
+        }
+
+        .contact-info-box {
+            background: #fff;
+            border-radius: 14px;
+            padding: 16px;
+            border: 1px solid #ead9c0;
+            font-size: 14px;
+        }
+
+        .contact-info-box p {
+            margin-bottom: 6px;
+        }
+
+        /* FOOTER */
+        footer {
+            border-top: 1px solid #e2d9c7;
+            background: #f4e5d2;
+            margin-top: 30px;
+        }
+
+        .footer-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 16px;
+            font-size: 12px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 8px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 800px) {
+            .hero-inner,
+            .about-grid,
+            .cards,
+            .products,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-inner {
+                padding-top: 24px;
+            }
+
+            nav ul {
+                display: none;
+                position: absolute;
+                top: 56px;
+                right: 0;
+                background: #fff;
+                flex-direction: column;
+                padding: 8px 12px;
+                border-bottom-left-radius: 12px;
+                border-left: 1px solid #ead9c0;
+                border-bottom: 1px solid #ead9c0;
+            }
+
+            nav ul.show {
+                display: flex;
+            }
+
+            .nav-toggle {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="nav-container">
+        <div class="logo-box">
+            <div class="logo-circle">HL</div>
+            <div class="logo-text">
+                <span>H'Lamen</span>
+                <span>Di sản vùng cao nguyên đá</span>
+            </div>
+        </div>
+
+        <nav>
+            <div class="nav-toggle" onclick="toggleMenu()">☰</div>
+            <ul id="nav-menu">
+                <li><a href="#home">Trang chủ</a></li>
+                <li><a href="#about">Giới thiệu</a></li>
+                <li><a href="#services">Dịch vụ</a></li>
+                <li><a href="#products">Sản phẩm</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO / HOME -->
+<section id="home" class="hero">
+    <div class="hero-inner">
+        <div>
+            <div class="hero-badge">
+                <span></span> Công ty TNHH Thương Mại Sản Xuất Rượu Hà Giang
+            </div>
+            <h1>H'Lamen – <span>Di sản vùng cao nguyên đá</span></h1>
+            <p class="hero-sub">
+                Chúng tôi gìn giữ và phát triển tinh hoa rượu ngô men lá, rượu tam giác mạch,
+                rượu nếp… được chưng cất thủ công trên vùng cao nguyên đá, mang đến trải nghiệm
+                êm dịu, đậm đà bản sắc miền cao.
+            </p>
+
+            <div class="hero-actions">
+                <button class="btn-primary" onclick="scrollToSection('products')">Xem sản phẩm</button>
+                <button class="btn-outline" onclick="scrollToSection('contact')">Liên hệ hợp tác</button>
+            </div>
+
+            <p class="hero-note">Giấy tờ pháp lý, kiểm nghiệm chất lượng &amp; ATTP sẽ được cung cấp đầy đủ khi đối tác yêu cầu.</p>
+        </div>
+
+        <div class="hero-image">
+            <div class="hero-bottle">
+                Bộ sưu tập Rượu H'Lamen
+            </div>
+            <div class="hero-tags">
+                <div class="hero-tag">Rượu ngô men lá</div>
+                <div class="hero-tag">Tam giác mạch</div>
+                <div class="hero-tag">Rượu nếp</div>
+                <div class="hero-tag">Ủ men lá truyền thống</div>
+                <div class="hero-tag"> di sản vùng cao nguyên đá</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>Giới thiệu doanh nghiệp</h2>
+    <p class="section-sub">
+        Định vị là đơn vị sản xuất rượu truyền thống chất lượng cao, H'Lamen hướng tới việc xây dựng
+        thương hiệu rượu Việt Nam mang đậm câu chuyện vùng cao nguyên đá Hà Giang.
+    </p>
+
+    <div class="about-grid">
+        <div class="about-box">
+            <h3>Tầm nhìn &amp; Sứ mệnh</h3>
+            <ul class="about-list">
+                <li>Xây dựng thương hiệu rượu vùng cao nguyên đá có chỗ đứng vững chắc trên thị trường trong nước.</li>
+                <li>Kết hợp bí quyết chưng cất truyền thống với quản lý chất lượng hiện đại, đảm bảo an toàn cho người dùng.</li>
+                <li>Tôn vinh giá trị nông sản địa phương: ngô, tam giác mạch, nếp, men lá…</li>
+            </ul>
+        </div>
+
+        <div class="about-box">
+            <h3>Thông tin cơ bản</h3>
+            <p><strong>Tên công ty:</strong> Công ty TNHH Thương Mại Sản Xuất Rượu Hà Giang</p>
+            <p><strong>Thương hiệu:</strong> H'Lamen</p>
+            <p><strong>Slogan:</strong> Di sản vùng cao nguyên đá</p>
+            <p><strong>Trụ sở:</strong> 381 tổ 11 đường Trần Phú, phường Hà Giang 2, T. Tuyên Quang</p>
+            <p><strong>Xưởng sản xuất:</strong> Khu đồng Lão, xã Thanh Sơn, T. Phú Thọ</p>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>Lĩnh vực hoạt động</h2>
+    <p class="section-sub">
+        H'Lamen tập trung vào sản xuất – thương mại rượu truyền thống và các hoạt động hỗ trợ phát triển thương hiệu.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Sản xuất rượu truyền thống</h3>
+            <p class="tagline">Từ hạt ngô – hạt lúa – tam giác mạch bản địa</p>
+            <p>
+                Sản xuất rượu ngô men lá, rượu tam giác mạch, rượu nếp… theo quy trình thủ công
+                kết hợp kiểm soát chất lượng hiện đại, đảm bảo hương vị đặc trưng và độ an toàn.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Gia công – Đặt hàng riêng</h3>
+            <p class="tagline">Dành cho khách sạn, nhà hàng, quà tặng doanh nghiệp</p>
+            <p>
+                Nhận gia công rượu theo yêu cầu (độ cồn, mẫu chai, bao bì, câu chuyện thương hiệu)
+                với sản lượng phù hợp cho các đối tác cần sản phẩm riêng biệt.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Quà tặng – Đặc sản vùng miền</h3>
+            <p class="tagline">Món quà mang hồn cao nguyên đá</p>
+            <p>
+                Thiết kế combo quà tặng rượu H'Lamen cho dịp lễ Tết, hội nghị, tri ân khách hàng,
+                kết hợp câu chuyện vùng cao tạo điểm nhấn khác biệt.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+    <h2>Sản phẩm tiêu biểu</h2>
+    <p class="section-sub">
+        Các dòng rượu cốt lõi, có thể điều chỉnh mô tả, độ cồn, dung tích theo thực tế của bạn.
+    </p>
+
+    <div class="products">
+        <div class="product">
+            <h3>Ngô men lá – Thượng Nguyên Túy</h3>
+            <span>≈ 24–29% vol • 500 ml</span>
+            <p>
+                Rượu ngô được ủ men lá truyền thống, chưng cất nhiều lần, vị êm, thơm ngọt,
+                thích hợp dùng trong bữa cơm sum họp gia đình hoặc tiếp khách thân tình.
+            </p>
+        </div>
+
+        <div class="product">
+            <h3>Tam giác mạch – Cẩm Túy Mạch</h3>
+            <span>≈ 24–29% vol • 500 ml</span>
+            <p>
+                Chắt lọc từ hạt tam giác mạch vùng cao, hương thơm nhẹ, hậu vị sâu,
+                mang sắc thái riêng của cao nguyên đá Hà Giang.
+            </p>
+        </div>
+
+        <div class="product">
+            <h3>Rượu nếp – Mường Cao Tửu</h3>
+            <span>≈ 24–29% vol • 500 ml</span>
+            <p>
+                Rượu nếp trắng, gạo nếp nương chọn lọc, ủ men lá, vị đặc trưng mang thương hiệu H'Lamen riêng biệt với các hương vị rượu nếp trên thị trường .
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Liên hệ</h2>
+    <p class="section-sub">
+        Quý khách hàng, nhà phân phối, đại lý hoặc đối tác quan tâm xin vui lòng để lại thông tin.
+        Chúng tôi sẽ chủ động liên hệ trong thời gian sớm nhất.
+    </p>
+
+    <div class="contact-grid">
+        <form onsubmit="handleSubmit(event)">
+            <label for="name">Họ và tên *</label>
+            <input id="name" name="name" type="text" required />
+
+            <label for="phone">Số điện thoại *</label>
+            <input id="phone" name="phone" type="tel" required />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" />
+
+            <label for="message">Nội dung cần trao đổi</label>
+            <textarea id="message" name="message"></textarea>
+
+            <button class="btn-primary" type="submit">Gửi thông tin</button>
+        </form>
+
+        <div class="contact-info-box">
+            <p><strong>Thông tin liên hệ trực tiếp:</strong></p>
+            <p><strong>Công ty:</strong> Công ty TNHH Thương Mại Sản Xuất Rượu Hà Giang</p>
+            <p><strong>Thương hiệu:</strong> H'Lamen</p>
+            <p><strong>Địa chỉ trụ sở:</strong> 381 tổ 11 đường Trần Phú, phường Hà Giang 2, T. Tuyên Quang</p>
+            <p><strong>Xưởng sản xuất:</strong> Khu đồng Lão, xã Thanh Sơn, T. Phú Thọ</p>
+            <p><strong>Điện thoại:</strong> 0826693989</p>
+            <p><strong>Email:</strong> Hagianglegacy@gmail.com</p>
+            <p><strong>Fanpage/Zalo OA:</strong> https://www.facebook.com/share/1BtrRiGnAS/?mibextid=wwXIfr</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-inner">
+        <div>© <span id="year"></span> H'Lamen – Công ty TNHH Thương Mại Sản Xuất Rượu Hà Giang.</div>
+        <div>Di sản vùng cao nguyên đá.</div>
+    </div>
+</footer>
+
+<script>
+    function toggleMenu() {
+        var menu = document.getElementById("nav-menu");
+        menu.classList.toggle("show");
+    }
+
+    function scrollToSection(id) {
+        var section = document.getElementById(id);
+        if (section) {
+            section.scrollIntoView({ behavior: "smooth" });
+        }
+    }
+
+    function handleSubmit(e) {
+        e.preventDefault();
+        alert("Form đang là bản demo. Khi đưa lên hosting, bạn có thể kết nối form này với email/Zalo/Google Sheet.");
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
